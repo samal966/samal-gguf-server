@@ -1,0 +1,9 @@
+{
+  "name": "SAMAL Cortex GGUF Server",
+  "image": "mcr.microsoft.com/devcontainers/cpp:ubuntu-22.04",
+  "forwardPorts": [8080],
+  "portsAttributes": {
+    "8080": {"label": "SAMAL GGUF API", "visibility": "public"}
+  },
+  "postStartCommand": "bash start-llama.sh"
+}
